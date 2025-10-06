@@ -29,8 +29,8 @@ This assignment demonstrates practical skills in **Oracle Multitenant Database A
   - `v$pdbs` to confirm PDB open
   - `dba_users` to confirm user creation
 - Configured auto-open at startup
-![alt text](<Screenshot 2025-10-06 201022-1.png>)
-![alt text](<Screenshot 2025-10-06 201643-1.png>)
+![alt text](<Screenshot 2025-10-06 201643.png>)
+![alt text](<Screenshot 2025-10-06 201022.png>)
 
 
 ---

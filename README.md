@@ -42,6 +42,7 @@ This assignment demonstrates practical skills in **Oracle Multitenant Database A
 
 ![alt text](<Screenshot 2025-10-06 210459-1.png>)
 ![alt text](<Screenshot 2025-10-06 210710.png>)
+![alt text](<Screenshot 2025-10-06 210459-1.png>)
 
 4. Temporary PDB Created  
 5. Both PDBs Displayed  

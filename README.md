@@ -1,5 +1,4 @@
 # PL-assignment2--Anitha-Mushimiyimana
-# PL-assignment2--Anitha-Mushimiyimana
 # Oracle Pluggable Database (PDB) Assignment
 
 **Student Name:** Anitha Mushimiyimana  
@@ -31,7 +30,6 @@ This assignment demonstrates practical skills in **Oracle Multitenant Database A
 - Configured auto-open at startup
 ![alt text](<Screenshot 2025-10-06 201643.png>)
 ![alt text](<Screenshot 2025-10-06 201022.png>)
-
 
 ---
 
